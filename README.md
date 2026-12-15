@@ -57,6 +57,8 @@ Want to see Erin and Beth explain or demo your (least) favorite image analysis c
 | Episode 44 - [Live from I2K/BINA 2026: LLM's, Image Analysis, and Moral Philosophy](https://youtu.be/M3hAPrFmBNs)| | | | [Images To Knowledge (I2K) conference](https://www.i2kconference.org), [Bioimaging North America (BINA)](https://www.bioimagingnorthamerica.org), [The Good Place TV Show](https://en.wikipedia.org/wiki/The_Good_Place), [How to Be Perfect: The Correct Answer to Every Moral Question (2022) - by Michael Schur](https://en.wikipedia.org/wiki/How_to_Be_Perfect) |
 | Episode 45 - [Finding the Right Starting Point 1/2: What Matters In An Existing Workflow?](https://youtu.be/iw8oZxmhJhk) | | | | |
 | Episode 46 - [So You Want to Be an Image Analyst - Career Advice](https://youtu.be/k5Xt3vPuPp8) | | | | |
+
+
 <p hidden>
 Commented out text not shown on the page- stuff in the arrow brackets with the ! is also a hidden comment
 
