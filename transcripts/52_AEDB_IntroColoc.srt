@@ -1,0 +1,1108 @@
+1
+00:00:16,000 --> 00:00:01,000
+Hello.
+
+2
+00:00:01,000 --> 00:00:02,000
+Hi.
+
+3
+00:00:02,000 --> 00:00:03,000
+So good to see you.
+
+4
+00:00:03,000 --> 00:00:04,000
+Hi.
+
+5
+00:00:04,000 --> 00:00:25,120
+Long time viewers may realize this is a whole new thing for Ask Erin Dearbeth.
+
+6
+00:00:25,120 --> 00:00:26,840
+We have a special guest.
+
+7
+00:00:26,840 --> 00:00:27,840
+Hello.
+
+8
+00:00:27,840 --> 00:00:28,840
+My name is Esteban.
+
+9
+00:00:28,840 --> 00:00:29,840
+Welcome.
+
+10
+00:00:29,840 --> 00:00:34,360
+Esteban, we are very happy to have you.
+
+11
+00:00:34,360 --> 00:00:37,080
+Thank you so much for coming and hanging out.
+
+12
+00:00:37,080 --> 00:00:38,080
+Thank you for having me.
+
+13
+00:00:38,080 --> 00:00:39,080
+This is so exciting.
+
+14
+00:00:39,080 --> 00:00:40,080
+Yeah.
+
+15
+00:00:40,080 --> 00:00:50,480
+Esteban is a fabulous postdoc on our team at the moment and has become quite the expert
+
+16
+00:00:50,480 --> 00:00:57,480
+on co-localization, which, you know, I think started as a, hey, we just have this one little
+
+17
+00:00:57,480 --> 00:00:59,880
+project in the lab that came in, you know, came in.
+
+18
+00:00:59,880 --> 00:01:05,480
+Do you mind taking a look at this into like absolute snowballing of things?
+
+19
+00:01:05,480 --> 00:01:12,840
+I was like, oh, well, since Esteban knows this, and so now he is a world expert and we thought
+
+20
+00:01:12,840 --> 00:01:19,600
+we would take advantage of the things that are in his brain that he can share with us.
+
+21
+00:01:19,600 --> 00:01:23,680
+So we thought we would have him join us today to talk about co-localization.
+
+22
+00:01:23,680 --> 00:01:24,680
+Yeah.
+
+23
+00:01:24,680 --> 00:01:25,680
+Thank you so much.
+
+24
+00:01:25,880 --> 00:01:29,560
+Co-localization is just, I mean, it's a thing that when we talk to people about like new
+
+25
+00:01:29,560 --> 00:01:32,360
+projects, almost everyone's like, I want to do co-localization.
+
+26
+00:01:32,360 --> 00:01:34,720
+It's like, well, what do you mean?
+
+27
+00:01:34,720 --> 00:01:37,800
+Like, do you like, is what you want to do co-localization?
+
+28
+00:01:37,800 --> 00:01:43,080
+And it's a term that's used so often and it's so often used wrongly that we thought we should
+
+29
+00:01:43,080 --> 00:01:47,520
+have an expert come and explain what we could say that was a little bit more precise and
+
+30
+00:01:47,520 --> 00:01:51,520
+how we could, you know, talk about co-localization in a way where we're really going to get to
+
+31
+00:01:51,520 --> 00:01:53,200
+the right answer more quickly.
+
+32
+00:01:53,200 --> 00:01:54,200
+Yeah.
+
+33
+00:01:54,240 --> 00:01:57,440
+Sometimes it's not even that it's used wrongly.
+
+34
+00:01:57,440 --> 00:02:03,960
+It's more that it's used vaguely because, yeah, there are kind of like a lot of flavors
+
+35
+00:02:03,960 --> 00:02:11,400
+of co-localization and each one have their own math, their own things that you have to
+
+36
+00:02:11,400 --> 00:02:18,960
+take care when acquiring the image for measuring and their own way of interpreting.
+
+37
+00:02:18,960 --> 00:02:24,160
+And so, yeah, it's a bigger field that I think most of us, well, certainly more.
+
+38
+00:02:24,600 --> 00:02:27,520
+Than I realized when I first started trying to do it.
+
+39
+00:02:28,240 --> 00:02:32,240
+More than when we asked you to please start working on becoming our co-localization expert.
+
+40
+00:02:32,600 --> 00:02:33,600
+Yeah.
+
+41
+00:02:34,360 --> 00:02:36,840
+I don't think that that was ever expressly stated.
+
+42
+00:02:36,840 --> 00:02:40,840
+I was just like, oh, yeah, I'm going to talk about this.
+
+43
+00:02:41,000 --> 00:02:44,320
+And then I realized, oh, this I don't understand.
+
+44
+00:02:44,320 --> 00:02:48,760
+And I dig more and I dig more and I ended up down the proverbial rubble hole.
+
+45
+00:02:51,040 --> 00:02:52,040
+All right.
+
+46
+00:02:52,480 --> 00:02:54,480
+So, yeah.
+
+47
+00:02:54,480 --> 00:03:00,200
+So I think for that it is useful have some visuals here.
+
+48
+00:03:01,840 --> 00:03:02,200
+Yeah.
+
+49
+00:03:02,200 --> 00:03:09,480
+So I think this is just to to illustrate a bit what I was saying that there are a lot
+
+50
+00:03:09,480 --> 00:03:20,400
+of flavors of co-localization and they are the literature has named them different things
+
+51
+00:03:20,440 --> 00:03:23,480
+to be able to be easier to recognize each one.
+
+52
+00:03:23,480 --> 00:03:28,880
+So the first thing to know about co-localization analysis, it is that it's a family of methods
+
+53
+00:03:29,680 --> 00:03:31,680
+to kind of study where.
+
+54
+00:03:32,840 --> 00:03:35,040
+Sorry, I'm just over here singing.
+
+55
+00:03:35,640 --> 00:03:39,560
+That happens sometimes, you know, anything is karaoke if you try hard enough.
+
+56
+00:03:39,560 --> 00:03:42,480
+So you said it's like a family.
+
+57
+00:03:42,480 --> 00:03:45,680
+I'm just being obnoxious and interrupting you.
+
+58
+00:03:46,360 --> 00:03:46,880
+Please.
+
+59
+00:03:46,880 --> 00:03:47,840
+No, no, no.
+
+60
+00:03:47,840 --> 00:03:51,640
+My problem is that you are singing too softly so I couldn't hear.
+
+61
+00:03:55,200 --> 00:03:56,600
+So they are family.
+
+62
+00:03:57,960 --> 00:04:02,800
+And yeah, basically, like the thing that unites all of the co-localization
+
+63
+00:04:04,320 --> 00:04:10,360
+flavors is that they tell you something about what happens between one channel on the image
+
+64
+00:04:10,360 --> 00:04:11,160
+and the other.
+
+65
+00:04:11,160 --> 00:04:14,920
+So it's a it's a relational type of metric.
+
+66
+00:04:15,160 --> 00:04:22,200
+And so there are different questions that you can ask that all can be answered by co-localization.
+
+67
+00:04:22,200 --> 00:04:28,560
+A very typical one is like, oh, I have a protein of interest label in one channel.
+
+68
+00:04:29,440 --> 00:04:30,160
+Where is it?
+
+69
+00:04:30,520 --> 00:04:30,880
+Right.
+
+70
+00:04:30,880 --> 00:04:33,200
+Within the cell with compartment is it.
+
+71
+00:04:33,200 --> 00:04:36,160
+So maybe you label a compartment.
+
+72
+00:04:36,160 --> 00:04:40,680
+This case, for example, Golgi, and you are interested to see if the images overlap.
+
+73
+00:04:41,160 --> 00:04:48,800
+So that kind of study to see like, oh, is this the signal of one channel?
+
+74
+00:04:48,800 --> 00:04:54,160
+Is it like on top of the another channel is what we call co-occurrence?
+
+75
+00:04:55,920 --> 00:05:01,280
+But that's a different question from, for example, asking, is the the local
+
+76
+00:05:01,280 --> 00:05:04,160
+abundance of a signal that is more dispersed?
+
+77
+00:05:04,360 --> 00:05:07,160
+Is it does it correlate with some other signals?
+
+78
+00:05:07,160 --> 00:05:10,520
+So in this case, we don't have discrete objects.
+
+79
+00:05:10,560 --> 00:05:13,520
+But rather have more diffuse signal.
+
+80
+00:05:13,520 --> 00:05:17,920
+And we want to see whether when one channel is bright, the other channel is bright.
+
+81
+00:05:17,920 --> 00:05:22,160
+And when the one is dimmer, the other ones dimmer, so they are kind of correlated.
+
+82
+00:05:23,240 --> 00:05:25,440
+And that is called correlation.
+
+83
+00:05:28,600 --> 00:05:31,080
+So I wouldn't have guessed that one.
+
+84
+00:05:31,080 --> 00:05:38,120
+Very, very, very common way of measuring correlation is with Pearson's correlation coefficient.
+
+85
+00:05:39,120 --> 00:05:42,320
+And that is what Pearson's measure is this, not this.
+
+86
+00:05:42,320 --> 00:05:45,920
+There are other metrics to measure co-occurrence and, for example,
+
+87
+00:05:45,920 --> 00:05:52,120
+Mander's co-localization coefficients are used to to measure co-occurrence.
+
+88
+00:05:52,120 --> 00:05:55,400
+The naming of the metrics are not always very helpful.
+
+89
+00:05:56,400 --> 00:05:58,440
+And so that can be confusing.
+
+90
+00:05:58,440 --> 00:06:01,240
+And sometimes different people call them slightly different things.
+
+91
+00:06:01,920 --> 00:06:04,280
+That is also another very dumb reason.
+
+92
+00:06:04,280 --> 00:06:06,000
+We would want to make this too easy.
+
+93
+00:06:06,000 --> 00:06:07,000
+Yeah.
+
+94
+00:06:07,600 --> 00:06:08,600
+Yeah.
+
+95
+00:06:08,600 --> 00:06:15,840
+So just to clarify, the one thing that separates this co-occurrence from the correlation
+
+96
+00:06:15,840 --> 00:06:21,600
+is you're saying co-occurrence doesn't actually account for pixel intensities.
+
+97
+00:06:23,000 --> 00:06:24,000
+Is that?
+
+98
+00:06:24,000 --> 00:06:26,000
+Well, yes, that's a good question.
+
+99
+00:06:26,000 --> 00:06:27,560
+It can or cannot.
+
+100
+00:06:27,560 --> 00:06:30,000
+So actually.
+
+101
+00:06:30,680 --> 00:06:32,440
+It depends is one of our favorite answers.
+
+102
+00:06:32,440 --> 00:06:33,440
+It depends.
+
+103
+00:06:33,440 --> 00:06:34,440
+Yeah.
+
+104
+00:06:34,440 --> 00:06:36,440
+It totally depends.
+
+105
+00:06:36,480 --> 00:06:40,440
+So that is a jump in the head.
+
+106
+00:06:40,440 --> 00:06:45,120
+But yeah, these different kind of metrics, like, for example,
+
+107
+00:06:45,120 --> 00:06:47,720
+this is kind of co-occurrence world, right?
+
+108
+00:06:47,720 --> 00:06:55,600
+And so you can see that we have some each one of these ones that are labeled in red
+
+109
+00:06:55,600 --> 00:07:01,920
+are different names for metrics, like mathematical calculations that you can do
+
+110
+00:07:01,920 --> 00:07:04,680
+in the image to get a number that tells you information.
+
+111
+00:07:05,680 --> 00:07:08,880
+And so you have some for co-occurrence and you have some correlation.
+
+112
+00:07:08,880 --> 00:07:15,200
+But you can also see that some of them are divided into further divided into two
+
+113
+00:07:15,200 --> 00:07:21,560
+different classes, which are like object based metrics and intensity based metrics.
+
+114
+00:07:21,560 --> 00:07:28,320
+So what you were asking, Erin, there are some co-occurrence metrics that don't take
+
+115
+00:07:28,320 --> 00:07:31,040
+into account the pixel intensity.
+
+116
+00:07:31,520 --> 00:07:38,240
+And so that, for example, is if you just threshold the one channel on the other
+
+117
+00:07:38,240 --> 00:07:44,320
+and see how much the masks overlap, that is a perfectly fine way of measuring
+
+118
+00:07:44,320 --> 00:07:49,880
+co-occurrence or overlap without taking into account what exactly is the pixel
+
+119
+00:07:49,880 --> 00:07:51,120
+value of each pixel.
+
+120
+00:07:51,120 --> 00:07:58,080
+But Mander's co-localization coefficients, for example, do that because they basically
+
+121
+00:07:58,120 --> 00:08:06,480
+weigh the amount of area overlap by the amount of signal that is overlapping.
+
+122
+00:08:08,160 --> 00:08:12,680
+So is it is a fair way to distinguish those then that those are co-occurrence
+
+123
+00:08:12,680 --> 00:08:14,880
+or methods that require some amount of thresholding?
+
+124
+00:08:16,960 --> 00:08:17,560
+Yes.
+
+125
+00:08:18,280 --> 00:08:22,680
+Yes, co-occurrence usually, yeah, you require thresholding because again,
+
+126
+00:08:22,680 --> 00:08:25,840
+you want to see how much signal overlaps with signal.
+
+127
+00:08:25,840 --> 00:08:30,480
+So at one point, you need to differentiate what is signal from what is not
+
+128
+00:08:30,480 --> 00:08:31,800
+signal in each channel.
+
+129
+00:08:39,200 --> 00:08:46,120
+If you were talking thresholding, that is a whole kind of words in co-localization
+
+130
+00:08:46,120 --> 00:08:51,280
+also because what threshold you use matters a lot.
+
+131
+00:08:51,280 --> 00:08:53,720
+So please stay away from manual thresholds.
+
+132
+00:08:54,720 --> 00:08:56,440
+The automatic threshold...
+
+133
+00:08:56,440 --> 00:08:59,680
+In general, stay away from them, but definitely for co-localization.
+
+134
+00:09:00,840 --> 00:09:07,720
+Like automatic thresholds like OZU or MINE are useful, but sometimes if the
+
+135
+00:09:08,440 --> 00:09:12,520
+histogram of the image changes a lot, it can break basically.
+
+136
+00:09:12,520 --> 00:09:19,120
+Like in this case, oh yeah, it is reasonable that the thresholded area is
+
+137
+00:09:19,520 --> 00:09:24,640
+only picking the bright pixels, but in this case, the automatic thresholds will
+
+138
+00:09:25,520 --> 00:09:29,360
+select a threshold even if there's no real signal in the image.
+
+139
+00:09:29,360 --> 00:09:30,880
+So you have to be careful with that.
+
+140
+00:09:30,880 --> 00:09:38,960
+And there are other more like threshold methods that are, for example,
+
+141
+00:09:38,960 --> 00:09:40,320
+designed for co-localization.
+
+142
+00:09:40,320 --> 00:09:44,960
+Cost test or threshold is one that is based on signal correlation.
+
+143
+00:09:44,960 --> 00:09:50,720
+And there's a really good method that is based on the single label negative
+
+144
+00:09:50,720 --> 00:09:55,920
+controls, like because you need to have for any co-localization experiment all the single labels.
+
+145
+00:09:59,840 --> 00:10:02,640
+That was too easy.
+
+146
+00:10:02,640 --> 00:10:03,120
+Yeah.
+
+147
+00:10:03,120 --> 00:10:04,000
+I handed it over.
+
+148
+00:10:04,960 --> 00:10:13,600
+And there's a really good explanation on that in this class that we can link later in the video.
+
+149
+00:10:15,840 --> 00:10:19,360
+But yeah, so go back.
+
+150
+00:10:20,800 --> 00:10:26,000
+Yeah, co-occurrence will usually require you to do some threshold.
+
+151
+00:10:28,480 --> 00:10:33,360
+And then just to complete, these are by far, I think, the two most common
+
+152
+00:10:34,000 --> 00:10:38,560
+flavors of co-localization that people mostly want to measure.
+
+153
+00:10:38,560 --> 00:10:47,920
+There's another very common thing that is even maybe, I don't know, debated whether it is
+
+154
+00:10:47,920 --> 00:10:49,040
+co-localization itself.
+
+155
+00:10:49,040 --> 00:10:56,560
+That is, for example, when you want to see you label a cell or a tissue or some structure
+
+156
+00:10:56,560 --> 00:11:03,840
+with two labels and want to see if they are both expressed in the same thing.
+
+157
+00:11:03,840 --> 00:11:05,760
+They don't have to be overlapping.
+
+158
+00:11:06,240 --> 00:11:12,000
+They can be, for example, in this case, we have this green marker.
+
+159
+00:11:14,000 --> 00:11:18,800
+Green marker A is kind of like in the nucleus or the cytoplasm of the cells.
+
+160
+00:11:18,800 --> 00:11:26,000
+And this marker B in magenta is on the periphery, on the membrane.
+
+161
+00:11:26,000 --> 00:11:32,560
+They're neither co-occurring nor correlating, but yet they are being co-expressed in the
+
+162
+00:11:32,560 --> 00:11:33,840
+same biological structure.
+
+163
+00:11:34,800 --> 00:11:43,360
+And so that's why it's weird to not necessarily all people agree that co-expression is a way
+
+164
+00:11:43,360 --> 00:11:48,560
+of co-localization, but a lot of people, when they want to say co-expression, they say
+
+165
+00:11:49,200 --> 00:11:50,000
+co-localization.
+
+166
+00:11:50,800 --> 00:11:52,800
+So that's why we include it here.
+
+167
+00:11:54,400 --> 00:11:58,560
+Yeah, we've definitely had people come in before and say, I want to look at co-localization
+
+168
+00:11:58,560 --> 00:12:00,400
+and what they mean is co-expression.
+
+169
+00:12:00,720 --> 00:12:01,120
+Yeah.
+
+170
+00:12:01,840 --> 00:12:03,760
+And we want to give them what they want.
+
+171
+00:12:03,760 --> 00:12:07,040
+And if that's what they need to measure, that's a completely valid thing to measure.
+
+172
+00:12:07,840 --> 00:12:08,640
+It's a different thing.
+
+173
+00:12:09,360 --> 00:12:09,600
+Yeah.
+
+174
+00:12:11,040 --> 00:12:16,480
+And if I'm not mistaken, there is a very good previous video in this channel about
+
+175
+00:12:17,600 --> 00:12:24,560
+finding double-positive structures, which is exactly what this is.
+
+176
+00:12:25,360 --> 00:12:26,720
+Yeah.
+
+177
+00:12:26,720 --> 00:12:33,280
+And finally, the final flavor of co-localization is called co-distribution.
+
+178
+00:12:33,280 --> 00:12:39,360
+And in this case, this is very useful, especially for super-resolution techniques,
+
+179
+00:12:40,000 --> 00:12:48,400
+because the more resolution that you have of a biological tissue, the less things seem to
+
+180
+00:12:48,560 --> 00:12:57,440
+correlate or co-occur, because you have such a good, such power to differentiate very small
+
+181
+00:12:57,440 --> 00:13:02,880
+things that are very close together, that things that before might have seemed to be overlapping
+
+182
+00:13:02,880 --> 00:13:07,680
+with one another, you see that, oh, no, they're just very close, but not in the same place.
+
+183
+00:13:08,800 --> 00:13:10,640
+And so what co-distribution looks like-
+
+184
+00:13:10,640 --> 00:13:12,000
+Because your relation is super.
+
+185
+00:13:13,120 --> 00:13:13,360
+Yeah.
+
+186
+00:13:13,760 --> 00:13:22,080
+So yeah, what co-distribution looks like is whether the, basically the distance between
+
+187
+00:13:22,080 --> 00:13:27,440
+one type of objects labeled with one marker and objects labeled with another
+
+188
+00:13:28,160 --> 00:13:33,120
+tend to be closer or further apart than you would expect just by random chance.
+
+189
+00:13:39,120 --> 00:13:42,720
+So yeah, and if you want an example of what you just said,
+
+190
+00:13:43,600 --> 00:13:51,280
+yeah, this is a case in which if we have like kind of a normal resolution, we would say, oh,
+
+191
+00:13:51,280 --> 00:13:58,240
+yeah, if you see this one pixel here, whatever is labeled in green and whatever is labeled
+
+192
+00:13:58,240 --> 00:14:02,240
+in magenta, they are both here. They are co-occurring. They're overlapping, right?
+
+193
+00:14:03,040 --> 00:14:06,800
+But if we increase the resolution, it's like, okay, it wasn't all this array,
+
+194
+00:14:06,800 --> 00:14:10,720
+it was just like this little pixel here. And if you keep going, it's like, oh, no,
+
+195
+00:14:10,720 --> 00:14:15,680
+they're not even overlapping at all. They're just two very close vesicles that
+
+196
+00:14:18,240 --> 00:14:22,880
+yeah, that are not on the same space. But that doesn't mean that they're not
+
+197
+00:14:22,880 --> 00:14:25,440
+co-localized for the purpose of what you want to study.
+
+198
+00:14:26,320 --> 00:14:33,440
+Co-localization is relative to the resolution that you're looking at.
+
+199
+00:14:33,440 --> 00:14:38,880
+If we were going to look at a satellite image of planet Earth,
+
+200
+00:14:39,600 --> 00:14:44,960
+Beth, Erin, and I would be co-localized probably, even though we are in different cities within
+
+201
+00:14:44,960 --> 00:14:56,320
+the US right now. So defining, it seems like then if you want to do co-localization,
+
+202
+00:14:57,120 --> 00:15:01,680
+there's a whole lot of things that you actually need to define within that
+
+203
+00:15:01,760 --> 00:15:11,440
+to figure out what your question even is. And interestingly, I think that is a thing that is
+
+204
+00:15:12,880 --> 00:15:19,200
+some challenging for some, you know, some sets of biologists in some contexts.
+
+205
+00:15:20,480 --> 00:15:26,000
+You know, we have people, we work with so many collaborators, and there are definitely times
+
+206
+00:15:26,000 --> 00:15:30,560
+when folks come to us and say, you know, like, oh, I want to do co-localization.
+
+207
+00:15:30,560 --> 00:15:36,240
+Like, that's an easy thing to say. But to then help, like, okay, what is your question?
+
+208
+00:15:36,240 --> 00:15:43,840
+Right? Like, what do you have that you want to measure all of these continued sort of nesting
+
+209
+00:15:43,840 --> 00:15:53,280
+questions? You have to be able to answer them. And it's not that the biologists can't, right?
+
+210
+00:15:53,280 --> 00:15:59,120
+Like, they know their biology, but maybe haven't gone into the data acquisition
+
+211
+00:15:59,680 --> 00:16:06,400
+or the seeking out collaboration, having dug down deep enough to know the answers
+
+212
+00:16:07,280 --> 00:16:11,120
+to have already thought through all the answers to all those questions to figure out, like,
+
+213
+00:16:11,120 --> 00:16:17,280
+well, what are we actually going to measure? Yeah. And to that point, I think another very useful
+
+214
+00:16:19,840 --> 00:16:28,240
+tool or resource that we can also link later is this workshop by Paul L'Oriel from UNC,
+
+215
+00:16:28,320 --> 00:16:35,360
+where he like basically describes co-localization as a, like, localization analysis as a series of
+
+216
+00:16:35,360 --> 00:16:42,560
+decisions that you have to make, like a lot of forks in the road, and how do you then need to
+
+217
+00:16:43,280 --> 00:16:50,720
+take into account all those decisions, all those forks to interpret the result that you have?
+
+218
+00:16:51,840 --> 00:16:58,000
+Right? It's like, there are, for example, is a lot of things. Simple is not one of them.
+
+219
+00:16:58,320 --> 00:17:06,480
+And so it just, there's no press a button and get the answer, unfortunately.
+
+220
+00:17:06,480 --> 00:17:13,280
+Yeah. Well, and, you know, in your comparison graph or your matrix there, your...
+
+221
+00:17:14,560 --> 00:17:15,200
+Yes.
+
+222
+00:17:15,200 --> 00:17:20,720
+Yeah. I mean, this just brings to mind that every metric that you pick,
+
+223
+00:17:21,280 --> 00:17:26,320
+like, there are decisions need to be made ahead of time, and there are consequences
+
+224
+00:17:27,280 --> 00:17:31,440
+for those decisions, right? So anything object-based with segmentation,
+
+225
+00:17:33,840 --> 00:17:38,080
+you know, you have to pick, how am I going to do the segmentation? How am I going to decide
+
+226
+00:17:38,080 --> 00:17:45,360
+my segmentation is good enough? You know, some of these require different controls than others.
+
+227
+00:17:45,440 --> 00:17:52,720
+Some of them, you know, some of them require very different acquisitions, you know,
+
+228
+00:17:53,280 --> 00:17:59,200
+acquisition of the microscope to be able to use some of these metrics than others do.
+
+229
+00:17:59,200 --> 00:18:06,720
+Yeah. Yeah. And again, as you said, even like, you have to really think these things ahead of time,
+
+230
+00:18:06,720 --> 00:18:12,320
+because like, the acquisition needs to be informed from, for what you're saying, for example,
+
+231
+00:18:12,560 --> 00:18:22,800
+correlation metrics are really affected by signal-to-noise ratio, sorry, by noise in general.
+
+232
+00:18:22,800 --> 00:18:31,120
+So maybe for... if you need to measure correlation, then dedicating a bit more time in your images to do,
+
+233
+00:18:31,120 --> 00:18:39,840
+like, an average of two sequential acquisitions is worth it. Whereas, for example, for overlap
+
+234
+00:18:40,480 --> 00:18:51,360
+metrics, the level of background or like the auto fluorescence can have a big impact,
+
+235
+00:18:51,360 --> 00:18:57,280
+because you have to define a threshold for what is signal, what is not. And if you have a high
+
+236
+00:18:57,280 --> 00:19:03,440
+background to begin with, that can affect it. So yeah, definitely think ahead of time. But even
+
+237
+00:19:03,440 --> 00:19:08,560
+after you choose, okay, yeah, definitely I need to measure correlation. I will use Pearson correlation
+
+238
+00:19:08,560 --> 00:19:13,920
+coefficient. Then there are other decisions, for example, like where do you measure?
+
+239
+00:19:15,280 --> 00:19:23,440
+Like, Pearson's does not necessarily require you to segment your image or to define a threshold,
+
+240
+00:19:24,320 --> 00:19:30,880
+but you can do it to restrict the which pixels you are taking into account for
+
+241
+00:19:31,760 --> 00:19:40,400
+your analysis. And so, for example, in this case, sometimes you, for example, can have
+
+242
+00:19:41,120 --> 00:19:46,080
+cells that are transfected and not all of them are expressing your protein of interest the same
+
+243
+00:19:46,080 --> 00:19:51,600
+level. Are you going to include the ones that are not expressing together with the ones that
+
+244
+00:19:52,240 --> 00:20:02,160
+do express it in the same analysis? Or sometimes artifacts happen. You certainly want to exclude
+
+245
+00:20:02,160 --> 00:20:12,560
+that because it will bias your metric. And similarly, you can have like segment, for example,
+
+246
+00:20:12,560 --> 00:20:16,640
+different structures within the cell, the nuclei, the whole cell or the cytoplasm,
+
+247
+00:20:16,640 --> 00:20:20,400
+where do you measure? Do you measure in the whole cell or do you measure in the nucleus or in the
+
+248
+00:20:20,400 --> 00:20:26,400
+cytoplasm? Or do you measure within the cells, but after applying a threshold, so only in the
+
+249
+00:20:26,400 --> 00:20:30,560
+brightest pixels in the cell? All of those decisions change the interpretation.
+
+250
+00:20:32,960 --> 00:20:35,120
+So you're saying it depends.
+
+251
+00:20:38,480 --> 00:20:41,520
+It sounds like colloquialization is actually pretty hard.
+
+252
+00:20:44,240 --> 00:20:45,200
+It is challenging.
+
+253
+00:20:45,280 --> 00:20:57,040
+But it's not impossible. It can be done. You just have to be careful with it. And again,
+
+254
+00:20:58,880 --> 00:21:04,720
+don't treat it as like, yeah, don't mistake it, but something easy. But there are a lot of hard
+
+255
+00:21:04,720 --> 00:21:12,480
+problems like scientists in general and biologists are used to tackling hard problems all the time.
+
+256
+00:21:12,560 --> 00:21:18,160
+That's basically the job description. This is just one more.
+
+257
+00:21:18,960 --> 00:21:23,760
+But it also definitely sounds like it's something where doing a pilot first so that you can pick
+
+258
+00:21:23,760 --> 00:21:28,080
+out the metric so you know what you should do in your final thing is extra super important. I mean,
+
+259
+00:21:28,080 --> 00:21:33,040
+it's always a good idea to do a pilot and to analyze your pilot, not just like, yep, pilot looks good.
+
+260
+00:21:35,200 --> 00:21:37,040
+Yeah, yeah, that sounds like it's super important here.
+
+261
+00:21:38,000 --> 00:21:42,480
+Yes, absolutely. Yeah, yeah, because again, with so many decisions, it's hard to know
+
+262
+00:21:44,080 --> 00:21:50,480
+the things you don't know you don't know until you get to them. And so like all the failure modes
+
+263
+00:21:50,480 --> 00:21:56,000
+that can happen in this long chain of decisions that makes the analysis of the images,
+
+264
+00:21:56,960 --> 00:22:01,120
+the only way to really know them is to like try them and find out.
+
+265
+00:22:01,120 --> 00:22:08,560
+Yeah, so many things, you know, you just kind of got to try it and figure it out.
+
+266
+00:22:09,280 --> 00:22:14,640
+Kind of life, right? I mean, well, we're gonna get philosophical here.
+
+267
+00:22:19,440 --> 00:22:26,480
+Yeah, and also like life, it is worth it trying out and making maybe like making mistakes.
+
+268
+00:22:27,440 --> 00:22:28,720
+That's how we learn.
+
+269
+00:22:30,720 --> 00:22:34,160
+Love it. Well, we also learned from great explanations like the one we just heard.
+
+270
+00:22:34,160 --> 00:22:42,240
+So yes, yeah, the phone a friend option is also a great way to learn things. And in this case,
+
+271
+00:22:42,240 --> 00:22:48,320
+thank you so much as Debonne for being our friend and giving us an
+
+272
+00:22:49,280 --> 00:22:59,680
+a d, giving us an in-ear, there we go, to collocalization. No matter how hard it is to get
+
+273
+00:22:59,680 --> 00:23:03,760
+those particular turn of phrase out of our respective mouths.
+
+274
+00:23:06,960 --> 00:23:10,160
+Yeah, thank you for stopping by the podcast. We really appreciate it.
+
+275
+00:23:10,960 --> 00:23:16,880
+Thank you for so much. I'm a longtime follower of the podcast. So it's really an honor to
+
+276
+00:23:18,560 --> 00:23:21,280
+to be here and hope to see more of this.
+
+277
+00:23:22,160 --> 00:23:24,000
+Thanks. Bye.
+

@@ -1,0 +1,564 @@
+1
+00:00:16,000 --> 00:00:24,880
+Hello. Hello. Welcome to a new series on the podcast. We are super excited to kick off
+
+2
+00:00:24,880 --> 00:00:33,840
+the series of informational interviews with other like imaging nerds. And as our first guest,
+
+3
+00:00:34,560 --> 00:00:40,560
+would you introduce yourself, please, my dear? Sure. My name is Caroline Miller. Some people also
+
+4
+00:00:40,560 --> 00:00:46,320
+call me Mills, kind of up to you, which one? When you meet me in public, you can decide.
+
+5
+00:00:46,320 --> 00:00:52,640
+But I am an imaging scientist out of Berkeley, California. I'm also, I've been a histologist
+
+6
+00:00:52,640 --> 00:00:59,200
+for 25 years, and I started off in clinical lab work. So I come from the histology side of things,
+
+7
+00:00:59,200 --> 00:01:04,320
+not necessarily the sort of computer science side. And then I feel like we've met in the middle
+
+8
+00:01:04,320 --> 00:01:12,560
+somehow. And, yeah, and then my background, should I go straight into the background? Yeah, yeah.
+
+9
+00:01:12,560 --> 00:01:17,760
+Tell us how did you, how did you get here? Okay. How did you become such a nerd?
+
+10
+00:01:18,320 --> 00:01:22,320
+Yes. Well, the nerd was always there. Let's be quite a bit more honest, right?
+
+11
+00:01:23,200 --> 00:01:27,840
+The nerd you gain when, when, when, yeah, when you're the uncool kid at school, and that's
+
+12
+00:01:27,840 --> 00:01:32,800
+fine with everybody, because I feel like we're all here now. So it's all good. Yeah. Yeah. Yeah. Yeah.
+
+13
+00:01:33,840 --> 00:01:38,640
+But then how did I become the imaging nerd? You know, I've always wanted to get towards imaging.
+
+14
+00:01:38,640 --> 00:01:44,080
+And I feel like every part of my career I've been doing histology for a long time has got me closer
+
+15
+00:01:44,080 --> 00:01:49,360
+and closer to that imaging part and the computer part of things. I always thought there'd be two
+
+16
+00:01:49,360 --> 00:01:54,320
+very separate things, you know, I'm in lab, Slicy, Slicy, Slicy, Stainy, Stainy, Stainy, right?
+
+17
+00:01:54,320 --> 00:01:59,440
+You know, and especially in earlier days where, you know, I was one of the first people to ever
+
+18
+00:01:59,440 --> 00:02:06,960
+take digital images in my lab for my master's degree. This was like 2002 in, in London. And it
+
+19
+00:02:06,960 --> 00:02:12,480
+was literally taking a DSLR and sticking it down the eyepieces, right? It was that that's the level
+
+20
+00:02:12,560 --> 00:02:16,800
+we were at. And then the disks, you know, you could take one high-power view, you know, 10
+
+21
+00:02:16,800 --> 00:02:21,920
+high-power views per sample or whatever you wanted to do at that point. It was very different. It
+
+22
+00:02:21,920 --> 00:02:28,080
+was harder to do. You know, you kind of had image J. And then all of a sudden there was this, I went
+
+23
+00:02:28,080 --> 00:02:32,800
+off into startup land for a little bit and like sort of moved away from it a little while. And I
+
+24
+00:02:32,800 --> 00:02:38,240
+came back five years later and boom, like, it's just, it happened. And you're like, you know, and I'm
+
+25
+00:02:38,320 --> 00:02:42,320
+sure that was very obvious to computer scientists because when I look at these algorithms that we
+
+26
+00:02:42,320 --> 00:02:47,280
+use now, definitely a lot of them were designed in the 70s and the 80s, right? And then we've been
+
+27
+00:02:47,280 --> 00:02:52,320
+applying them to images and figuring out how we do the decoding ever since. So yeah, so I'm sure
+
+28
+00:02:52,320 --> 00:02:56,800
+it's obvious to the people, but I was like, whoa, we can do like whole slide images now.
+
+29
+00:02:58,560 --> 00:03:04,960
+You know, so to back up just a little bit, I, I came over to America in 2002. I worked at UCSF and
+
+30
+00:03:04,960 --> 00:03:11,680
+did basic, basic research. I worked in a breast cancer research lab, molecular biology. So I
+
+31
+00:03:11,680 --> 00:03:17,200
+cut my teeth in early affymatrix arrays, right? So and then ran away from that big data a little bit.
+
+32
+00:03:17,760 --> 00:03:24,160
+Talk about spatial maybe later, but you know, definitely, definitely sort of saw the opportunity
+
+33
+00:03:24,160 --> 00:03:29,200
+for those kinds of sort of metrics happening in science then. And then I went to the Gladstone
+
+34
+00:03:29,200 --> 00:03:36,240
+Institutes, which is where I met Erin a long time ago. And it was well, you know, but yeah,
+
+35
+00:03:36,240 --> 00:03:40,000
+quite a while ago. You don't need to say that. Move on, move on, move on.
+
+36
+00:03:43,600 --> 00:03:48,240
+And there I ran the histology and light microscopy core. And that's really where I cut my microscope
+
+37
+00:03:48,240 --> 00:03:54,000
+experience. You know, I was very much a histologist coming into a microscopist land. So there I did
+
+38
+00:03:54,000 --> 00:03:58,800
+some confocal, we did some early 3D imaging, we've let the optical projection tomography machine,
+
+39
+00:03:58,800 --> 00:04:02,960
+which was kind of like a poor man's light sheet. Didn't quite do the light sheet though.
+
+40
+00:04:04,080 --> 00:04:09,360
+It did allow a CT side of view of like a clear sample. So we did some really cool stuff there.
+
+41
+00:04:10,160 --> 00:04:16,080
+So that was where my microscopy and my histology sort of started. Also like really complex
+
+42
+00:04:16,080 --> 00:04:21,520
+sectioning, you know, taking embryos of different ages and sectioning for chamber view hearts and
+
+43
+00:04:22,160 --> 00:04:26,720
+doing all kinds of really complicated, really getting into the biology and understanding
+
+44
+00:04:26,720 --> 00:04:31,920
+rotation and how things like that really show up when you're looking at it on a microscope
+
+45
+00:04:31,920 --> 00:04:37,280
+slide. So, you know, I look back at my day of my days, then, you know, it's still only 10,
+
+46
+00:04:38,000 --> 00:04:43,520
+like 12, like 10, 12, 13 years ago, some of that. And when I look back, like the images,
+
+47
+00:04:43,520 --> 00:04:48,960
+they're great images, but they're all this single shot. It's kind of like so unsatisfying now. You
+
+48
+00:04:48,960 --> 00:04:53,520
+know, I used to take all these, like I'd zoom all the way out. And I'd try and get the whole
+
+49
+00:04:53,520 --> 00:04:58,960
+section so you could see context. And then I'd zoom in and you can see all my attempts of trying to
+
+50
+00:04:58,960 --> 00:05:04,960
+do that versus now, you know, we have a lot more play to just even just visualizing, right? We
+
+51
+00:05:04,960 --> 00:05:09,760
+don't even need to start at any image analysis. We can take the visualization of the data, putting
+
+52
+00:05:09,760 --> 00:05:15,280
+things side by side, zooming around in different regions, right? And we can really assess much
+
+53
+00:05:15,280 --> 00:05:22,080
+better what's happening with that imaging data versus me giving a little report, you know, in my,
+
+54
+00:05:22,160 --> 00:05:27,440
+in my, you know, scooting around it with my microscope. So, so I've definitely seen all
+
+55
+00:05:28,400 --> 00:05:33,760
+views of it, right? So from the Gladstone, I worked at a microscope company and we had a little
+
+56
+00:05:33,760 --> 00:05:39,440
+microscope that sliced an image tissue at the same time. It had like a diamond blade and you'd
+
+57
+00:05:39,440 --> 00:05:46,080
+shoot light through it. And then you'd have a line scanning camera. And it was continually moving.
+
+58
+00:05:46,080 --> 00:05:53,520
+So everything was moving. And it turns out it's not very good for squishy samples because it's
+
+59
+00:05:53,520 --> 00:05:56,960
+the artifacts that come back are not very consistent. So computers don't like them.
+
+60
+00:05:57,840 --> 00:06:04,480
+And it's, you know, two petabytes of data for like a centimeter cubed of data. So, so that had
+
+61
+00:06:04,480 --> 00:06:10,560
+problems. And like I said, I came out of that land and I went to work in a biopharma company
+
+62
+00:06:10,960 --> 00:06:17,840
+in South San Francisco. And that's really where I saw, because they had the money, right?
+
+63
+00:06:17,840 --> 00:06:25,200
+That where I had the access straight away, straight out to like two Zeiss, the Zeiss
+
+64
+00:06:25,200 --> 00:06:30,560
+hundred slide scanners, and then Visio Farm and Halo, which is, you know, which I was kind of
+
+65
+00:06:30,560 --> 00:06:37,120
+getting to that's the ones that I use. So Visio Farm and Halo are more sort of for profit, what do
+
+66
+00:06:37,120 --> 00:06:43,760
+you say? Commercial, commercial image analysis software, right? And, and from there is kind of
+
+67
+00:06:43,760 --> 00:06:49,840
+how I found my way back into your view, you guys, is beautiful CellProfiler, which is amazingly useful.
+
+68
+00:06:50,800 --> 00:06:57,440
+And I'd done it image J a lot, but then Qpath came into my life. So I've spent, I spent those few
+
+69
+00:06:57,440 --> 00:07:03,840
+times at Unity, that was also just before the pandemic. So I basically force fed myself, Visio
+
+70
+00:07:03,840 --> 00:07:10,560
+Farm, started to understand the algorithms and the words that were being used underneath, and then
+
+71
+00:07:10,560 --> 00:07:18,080
+kind of worked my way backwards to sort of image science, you know, and then also joining Bina was
+
+72
+00:07:18,080 --> 00:07:24,320
+also amazing for that, because I get to meet you guys, I got to see you meet Erin again, I got to
+
+73
+00:07:24,320 --> 00:07:29,440
+meet you, Beth, and then all the other people that are on that working group with us that were I can,
+
+74
+00:07:29,440 --> 00:07:33,520
+you know, it's all the makers of all these big companies, of all these big open source
+
+75
+00:07:33,520 --> 00:07:39,120
+softwares that have been in my life for so long. And so that has also really added to my skill set
+
+76
+00:07:40,320 --> 00:07:46,080
+to, to figure it out what the heck I'm doing. So, and then where I am now is I'm a consultant,
+
+77
+00:07:46,080 --> 00:07:52,160
+I kind of work for myself. It's pretty, it's pretty nice, I got to say, and I can kind of pick my own
+
+78
+00:07:52,160 --> 00:07:59,200
+battles in a lot of respects. And I also have a lot of free time for, you know, a now teenage boy,
+
+79
+00:07:59,200 --> 00:08:08,080
+and then some really crazy, silly art activities that I also do. Yeah. Awesome. What a, that is a
+
+80
+00:08:08,080 --> 00:08:15,760
+fascinating career. Yeah, yeah. I'm kind of lining up an expert too, like I'm poking around at UC
+
+81
+00:08:15,760 --> 00:08:20,400
+Berkeley for like the last, like sort of coming back, because academia is where my heart is.
+
+82
+00:08:21,120 --> 00:08:28,000
+It's not always where the less, the more satisfying job roles are in both, you know, getting stuff done.
+
+83
+00:08:29,360 --> 00:08:34,640
+As well as, as also just the money and the money you can get back from that,
+
+84
+00:08:34,640 --> 00:08:39,600
+just for that short period of time, right? And right now where I am in the consulting role,
+
+85
+00:08:39,600 --> 00:08:44,400
+like, I kind of pay myself and I do decent, I do decent, but I also get to do lots of other things
+
+86
+00:08:44,400 --> 00:08:51,440
+too. So, if I feel that if somebody's going into the career or whatever the choice, it has to be a
+
+87
+00:08:51,440 --> 00:08:57,920
+balance between those things, right? We still have to have fun. We have lots outside all of the
+
+88
+00:08:59,280 --> 00:09:03,600
+yeah. Yeah. Well, and you wouldn't be able to, I imagine, wouldn't have been able to have
+
+89
+00:09:04,640 --> 00:09:09,040
+made a successful career as a consultant without all of the experience that you have
+
+90
+00:09:09,040 --> 00:09:12,800
+beforehand, you know, in all of those other locations before. Yeah. You know,
+
+91
+00:09:12,800 --> 00:09:17,760
+yeah. And then the contacts that you make, right? And the way that it moves through,
+
+92
+00:09:17,760 --> 00:09:21,840
+and then you meet these people again, and they're over here, and then sometimes they're here,
+
+93
+00:09:21,840 --> 00:09:28,320
+and then they pop up again, like 15 years later, you know, it's, it's always good to be,
+
+94
+00:09:28,320 --> 00:09:34,240
+to have that open mind, whichever part you're in in your career, to, to the people around you,
+
+95
+00:09:34,240 --> 00:09:38,800
+and taking advantage of the fact that it, it's a lot about that and how you move through this,
+
+96
+00:09:39,440 --> 00:09:45,040
+through the science community. So yeah, totally agree. Yeah. So I could not be doing what I'm
+
+97
+00:09:45,040 --> 00:09:49,200
+doing now without, I've done all that, because a lot of the people that come to me, you know,
+
+98
+00:09:49,200 --> 00:09:54,160
+I still work for the spin-off company from the Gladstone as well. So there we go. There's that
+
+99
+00:09:54,240 --> 00:10:02,160
+one connection. And my other company's main squeeze right now was I met the, I met the CSO of that
+
+100
+00:10:02,160 --> 00:10:09,200
+company at the Gladstone. I was doing work for a previous biotech. He was at. So those are my two
+
+101
+00:10:09,200 --> 00:10:15,520
+main squeezes for the last couple of years. And though both of those came through other contacts.
+
+102
+00:10:15,520 --> 00:10:23,200
+So yeah, totally right. Yeah. So if you had a piece of advice for someone who wanted to be in
+
+103
+00:10:23,200 --> 00:10:29,280
+bio-imaging, somebody, like someone like you earlier in their career, like any career advice that you
+
+104
+00:10:29,280 --> 00:10:35,120
+want to drop, what would that be? Yeah. Be open to all the things, right? No matter how weird it
+
+105
+00:10:35,120 --> 00:10:40,720
+sounds, there's always something to learn from doing something hard, as well as doing easy things
+
+106
+00:10:40,720 --> 00:10:47,360
+that you think you can't learn anything else from, right? So be mindful of that. Grab a big
+
+107
+00:10:47,360 --> 00:10:54,640
+opportunity you can and roll with it. And also try to make sure that you're having a very, make
+
+108
+00:10:54,640 --> 00:11:01,600
+sure that you're feeling satisfied in yourself as well, right? Always listen to yourself because
+
+109
+00:11:01,600 --> 00:11:05,520
+we're not in this to be miserable, right? And also, miserable scientists don't do good science.
+
+110
+00:11:08,800 --> 00:11:14,640
+Awesome. And then I definitely, go ahead. I definitely respond to what you're saying about,
+
+111
+00:11:15,280 --> 00:11:20,640
+making sure also, you're having some amount of enjoyment. Like, work is work. It can't always be
+
+112
+00:11:20,640 --> 00:11:26,880
+fun. But if you can't find little bits of joy in what you're doing, at least for me, I know,
+
+113
+00:11:26,880 --> 00:11:32,560
+that that's a job where I'm going to just be miserable. Yes. Yeah. Don't put yourself into
+
+114
+00:11:32,560 --> 00:11:36,720
+something that's going to be miserable. If you do try and get as much out of it as you can, right?
+
+115
+00:11:36,720 --> 00:11:42,960
+Sometimes you can't always avoid it. And the other thing that I think I'd say,
+
+116
+00:11:43,040 --> 00:11:49,600
+that I'm realizing now I'm getting open to the open source world is don't get hung up by the
+
+117
+00:11:49,600 --> 00:11:55,920
+new thing all the time. Because it seems to me, I have a limited palette of things to choose from
+
+118
+00:11:55,920 --> 00:12:02,720
+in Visio Farm and Halo. Whereas you guys, it's infinite. And it just keeps coming and it changes
+
+119
+00:12:02,720 --> 00:12:07,120
+and it does all the things. And then you're like, Oh, this is cool and shady. And this is cool and
+
+120
+00:12:07,120 --> 00:12:12,800
+shady. But sometimes it's not going to get you to the job that you want to get. Right?
+
+121
+00:12:13,360 --> 00:12:17,760
+So definitely some of the more AI models, I totally hear that update, all of that. But some of
+
+122
+00:12:17,760 --> 00:12:23,520
+those real simple tasks that we do all the time, don't keep trying to reinvent it. Because I think
+
+123
+00:12:23,520 --> 00:12:28,720
+I have sometimes, I was calling it to myself, it might have a name, you might know it. It's like
+
+124
+00:12:28,720 --> 00:12:36,640
+a pipeline paralysis. I was calling it to myself. Right? More than one tool and I don't know which
+
+125
+00:12:36,720 --> 00:12:42,080
+one to use and which one works better in this situation. Right? Well, we say a lot.
+
+126
+00:12:43,440 --> 00:12:48,640
+As I say, we say a lot that like the best tool, part of the answer to that is a tool that you
+
+127
+00:12:48,640 --> 00:12:55,680
+know how to use. So like the best tool for this, a workflow may be different for different people.
+
+128
+00:12:56,720 --> 00:13:02,160
+Depending on what you have access to and what you have the time and energy and existing skill set
+
+129
+00:13:02,160 --> 00:13:09,200
+to figure out. So I think that's yeah. Yeah, definitely. Yeah, I have to remind myself about
+
+130
+00:13:09,200 --> 00:13:16,320
+that too. Yeah. Well, finally, do you have a hot take to share with us?
+
+131
+00:13:17,840 --> 00:13:24,400
+Oh yeah, pipeline paralysis I think is a hot take. Also, hot take would be
+
+132
+00:13:24,400 --> 00:13:30,960
+pipeline paralysis as well as networking. It's not just the computer stuff,
+
+133
+00:13:30,960 --> 00:13:35,200
+it's getting out and meeting the people. BINA is an amazing thing or wherever you are in the
+
+134
+00:13:35,200 --> 00:13:40,400
+world. There's Choret, Lemio from Europe and there's other organizations, Global Bio-Everaging as well.
+
+135
+00:13:41,040 --> 00:13:46,560
+But getting yourself involved, never because otherwise you can get really isolated in your own
+
+136
+00:13:46,560 --> 00:13:50,560
+little part. Right? So get out there and see what's out there and what's available.
+
+137
+00:13:52,560 --> 00:13:58,240
+Awesome. Well, thank you so much for joining us, Mills. It has been a delight. We appreciate your
+
+138
+00:13:58,320 --> 00:14:06,000
+time. Thank you for kicking off this whole series. You've set a high bar for other people in terms of
+
+139
+00:14:06,000 --> 00:14:11,200
+the fascinating things that they've done in their career. Wonderful. Well, thank you very much. I
+
+140
+00:14:11,200 --> 00:14:16,320
+appreciate you ladyes for including me in this. And yeah, I keep doing you. I love to hear your
+
+141
+00:14:16,320 --> 00:14:32,240
+lovely sparkly voices on that podcast. Thank you. Bye.
+

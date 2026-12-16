@@ -1,0 +1,760 @@
+1
+00:00:16,000 --> 00:00:07,000
+Hello, Erin.
+
+2
+00:00:07,000 --> 00:00:10,000
+Hello, Beth.
+
+3
+00:00:10,000 --> 00:00:19,560
+Lovely to see you.
+
+4
+00:00:19,560 --> 00:00:23,360
+Always a delight to see you and always a delight to be here on the podcast.
+
+5
+00:00:23,360 --> 00:00:27,280
+I agree.
+
+6
+00:00:27,280 --> 00:00:31,600
+I wanted to talk about today something that we just recently realized we've never actually
+
+7
+00:00:31,600 --> 00:00:32,600
+done an episode on.
+
+8
+00:00:32,600 --> 00:00:37,040
+A little surprising because this is something where we have a written blog post about Self
+
+9
+00:00:37,040 --> 00:00:41,440
+Profiler, but we've never actually put it on the podcast, which is about the difference
+
+10
+00:00:41,440 --> 00:00:45,280
+between all the different object identification modules in Self Profiler.
+
+11
+00:00:45,280 --> 00:00:46,280
+I like it.
+
+12
+00:00:46,280 --> 00:00:52,480
+Particularly identify primary, secondary, and tertiary objects because it doesn't necessarily
+
+13
+00:00:52,480 --> 00:00:58,200
+make sense what that even means and how you use them together.
+
+14
+00:00:58,200 --> 00:01:04,160
+So I wanted to do a quick demo of what those three different modules are and especially
+
+15
+00:01:04,160 --> 00:01:07,040
+like when you would pick each one.
+
+16
+00:01:07,040 --> 00:01:08,360
+Oh, nice.
+
+17
+00:01:08,360 --> 00:01:16,240
+Love it.
+
+18
+00:01:16,240 --> 00:01:20,400
+So I'm using here our beginner segmentation tutorial that we've used in a couple of other
+
+19
+00:01:20,400 --> 00:01:22,320
+videos.
+
+20
+00:01:22,320 --> 00:01:26,480
+It starts with identify primary, secondary, and tertiary objects.
+
+21
+00:01:26,480 --> 00:01:30,760
+This is self-painting data, so we have five different channels.
+
+22
+00:01:30,760 --> 00:01:36,840
+We're going to start by identifying the nuclei in the DNA channel.
+
+23
+00:01:36,840 --> 00:01:42,480
+When you're doing object identification with these modules, there's also plugins and things
+
+24
+00:01:42,480 --> 00:01:47,400
+you can use for doing object identification like run cell posts or run stardust.
+
+25
+00:01:47,400 --> 00:01:52,280
+If you're using the Self Profiler basics, you're always going to want to start with
+
+26
+00:01:52,800 --> 00:01:54,280
+identify primary objects.
+
+27
+00:01:54,280 --> 00:02:02,080
+So if I just run that module, I have some lovely nuclei, some that are thrown out for touching
+
+28
+00:02:02,080 --> 00:02:06,640
+the edge, but everything else looks pretty nice.
+
+29
+00:02:06,640 --> 00:02:13,920
+Where other than here we have two nuclei that should probably be called two nuclei.
+
+30
+00:02:13,920 --> 00:02:17,240
+They're being called one nucleus, but that's hard.
+
+31
+00:02:17,240 --> 00:02:19,920
+They're really touching each other.
+
+32
+00:02:19,960 --> 00:02:23,960
+That's a mistake that I can completely understand why Self Profiler made.
+
+33
+00:02:23,960 --> 00:02:30,840
+Identify primary objects has the advanced settings on, and you can see there's lots
+
+34
+00:02:30,840 --> 00:02:32,560
+of them.
+
+35
+00:02:32,560 --> 00:02:37,120
+There's lots of them because identify primary objects is making decisions about where objects
+
+36
+00:02:37,120 --> 00:02:41,320
+are based only on this image that we're looking at.
+
+37
+00:02:41,320 --> 00:02:44,880
+It's not using any other clues or hints.
+
+38
+00:02:44,880 --> 00:02:51,080
+So it needs to have a lot of tunable parameters so we find the exact right objects that the
+
+39
+00:02:51,080 --> 00:02:54,320
+euthiologist actually want.
+
+40
+00:02:54,320 --> 00:02:57,480
+It's a pretty complicated module from a setting sense.
+
+41
+00:02:57,480 --> 00:03:08,880
+A lot of times we like to start with finding nuclei because often in biology, a nucleus
+
+42
+00:03:08,880 --> 00:03:12,680
+is easier to define than a cell.
+
+43
+00:03:12,680 --> 00:03:16,040
+In the sense of nuclei dyes are bright.
+
+44
+00:03:16,040 --> 00:03:22,040
+We often manage them in blue, which is a channel where there's often not much autofluorescence.
+
+45
+00:03:22,040 --> 00:03:30,200
+They tend to touch each other less often than cells do, though clearly in this case we can
+
+46
+00:03:30,200 --> 00:03:35,720
+see that sometimes nuclei still touch each other.
+
+47
+00:03:35,720 --> 00:03:39,480
+Generally they're sort of rounder, better behaved than cells.
+
+48
+00:03:39,480 --> 00:03:45,200
+Biologically, in many kinds of biology, we can assume that every nucleus has a cell and
+
+49
+00:03:45,200 --> 00:03:48,360
+every cell has a single nucleus.
+
+50
+00:03:48,360 --> 00:03:51,520
+Obviously that's not true for all kinds of biology because nothing is true for all kinds
+
+51
+00:03:51,520 --> 00:03:54,760
+of biology.
+
+52
+00:03:54,760 --> 00:04:00,160
+But in many cases where we're working, we can often make this assumption.
+
+53
+00:04:00,600 --> 00:04:06,800
+If we can make this assumption, very early on in CellProfiler DNA, the decision was
+
+54
+00:04:06,800 --> 00:04:13,320
+made of we should have it be a standard workflow that if we have found nuclei, we can take
+
+55
+00:04:13,320 --> 00:04:18,320
+those nuclei and expand out around them into cells.
+
+56
+00:04:18,320 --> 00:04:20,320
+Make sense?
+
+57
+00:04:20,320 --> 00:04:23,840
+This is where the idea of an identify secondary object comes from.
+
+58
+00:04:23,840 --> 00:04:28,560
+It's called a secondary object because it should be done second after you make an original
+
+59
+00:04:28,560 --> 00:04:32,200
+primary object.
+
+60
+00:04:32,200 --> 00:04:39,760
+It takes in the nuclei that we found in the first step and it builds a second object around
+
+61
+00:04:39,760 --> 00:04:42,240
+the seed that is that first nucleus.
+
+62
+00:04:42,240 --> 00:04:44,680
+That has some implications.
+
+63
+00:04:44,680 --> 00:04:47,080
+Let's take a look at our cells here.
+
+64
+00:04:47,080 --> 00:04:52,360
+Again, overall our cells look pretty good.
+
+65
+00:04:52,360 --> 00:04:59,880
+But again, the implication being that because we're starting from our nuclei, any mistakes
+
+66
+00:04:59,880 --> 00:05:06,600
+that we make at the nuclei level will persist into the cell segmentation.
+
+67
+00:05:06,600 --> 00:05:12,240
+So here I only found one nucleus and so therefore even it though, again here I can sort of tell
+
+68
+00:05:12,240 --> 00:05:16,760
+that there should be a dividing line here like the cell is probably cytokinesic and
+
+69
+00:05:16,760 --> 00:05:24,200
+should be two cells, because I made this mistake at the nucleus level, it carries through into
+
+70
+00:05:24,200 --> 00:05:28,000
+the cell level because we've sort of set the number of objects and their approximate centers
+
+71
+00:05:28,000 --> 00:05:30,000
+here.
+
+72
+00:05:30,000 --> 00:05:35,040
+So oftentimes people will come to us and they'll say, my cell segmentation, like cells are
+
+73
+00:05:35,040 --> 00:05:41,280
+being cut weirdly and things like that and their cells are secondary objects.
+
+74
+00:05:41,280 --> 00:05:47,000
+And so it's like, oh, well that's not actually a problem with your cell segmentation.
+
+75
+00:05:47,000 --> 00:05:51,120
+That problem starts earlier, that problem starts back way back at your nuclei.
+
+76
+00:05:51,120 --> 00:05:57,200
+So if I change and let me actually pull up my cells in my nuclei in the workspace viewer
+
+77
+00:05:57,200 --> 00:06:05,720
+just so it's a little bit easier to see what's going on.
+
+78
+00:06:05,720 --> 00:06:06,960
+I love the workspace viewer.
+
+79
+00:06:06,960 --> 00:06:07,960
+The workspace viewer is magical.
+
+80
+00:06:07,960 --> 00:06:08,960
+Go ahead.
+
+81
+00:06:08,960 --> 00:06:22,880
+And it's two nuclei and our cells.
+
+82
+00:06:22,880 --> 00:06:31,760
+So if we zoom in over here on this guy, if I change my declumping settings to try to
+
+83
+00:06:31,760 --> 00:06:40,480
+make it so that I actually get this object correctly and let it sort of split, it might
+
+84
+00:06:40,480 --> 00:06:42,240
+take me a couple tries to get this right.
+
+85
+00:06:42,240 --> 00:06:43,640
+But look at that.
+
+86
+00:06:43,640 --> 00:06:47,040
+Got it in one.
+
+87
+00:06:47,040 --> 00:06:51,720
+So now I've run just identify primary objects.
+
+88
+00:06:51,720 --> 00:06:55,160
+And so my primary object has been split.
+
+89
+00:06:55,160 --> 00:07:00,780
+And as soon as I run identify secondary objects again, my secondary object now follows the
+
+90
+00:07:00,780 --> 00:07:04,580
+split that was made in that first object.
+
+91
+00:07:04,580 --> 00:07:11,000
+So if you're using ID primary and ID secondary, if you feel like your secondary object isn't
+
+92
+00:07:11,000 --> 00:07:15,800
+being split the way you want it to be split, maybe it's over split, maybe it's under split,
+
+93
+00:07:15,800 --> 00:07:20,380
+here with these settings, it actually looks like, you know, it's doing a pretty good job
+
+94
+00:07:20,380 --> 00:07:26,540
+up until we get to the edge of the image and then bad things are happening.
+
+95
+00:07:26,540 --> 00:07:30,580
+What you actually need to do is fix your primary object settings because that's where
+
+96
+00:07:30,580 --> 00:07:33,780
+your problem came from because that's going to control sort of where the centers of the
+
+97
+00:07:33,780 --> 00:07:38,900
+objects are.
+
+98
+00:07:38,900 --> 00:07:44,440
+And so once we had this, you know, super common workflow we wanted to support of if I have
+
+99
+00:07:44,440 --> 00:07:48,740
+nuclear, I want to build cells around them, is then like, well, what if I want to look
+
+100
+00:07:48,740 --> 00:07:51,300
+at the cytoplasm?
+
+101
+00:07:51,300 --> 00:07:56,600
+Subprofiler again, super early on added this idea of a tertiary object, which is if I have
+
+102
+00:07:56,600 --> 00:08:03,520
+two objects that are in a one to one relationship, so I shouldn't use this, you know, for things
+
+103
+00:08:03,520 --> 00:08:08,760
+that have been identified with like, totally different things, but that I can say, I had
+
+104
+00:08:08,760 --> 00:08:14,760
+my nuclei, I grew my nuclei one to one into cells, if I want just the object that is sort
+
+105
+00:08:14,760 --> 00:08:22,680
+of the difference between them and get the cytoplasm, I can get that from here.
+
+106
+00:08:22,680 --> 00:08:26,420
+And so this is a super common subprofiler idiom.
+
+107
+00:08:26,420 --> 00:08:31,200
+If when you have something that's like a small object and I want to, you know, make a big
+
+108
+00:08:31,200 --> 00:08:34,160
+object around it.
+
+109
+00:08:34,160 --> 00:08:36,840
+Nice.
+
+110
+00:08:36,840 --> 00:08:43,040
+So that's some so that is one common case, but often there's there's also another very
+
+111
+00:08:43,040 --> 00:08:51,800
+common case, which is, I have a big object and it's full of some not one smaller objects.
+
+112
+00:08:52,800 --> 00:08:57,560
+It might be I have a cell and it's full of, you know, folk like different little like
+
+113
+00:08:57,560 --> 00:08:59,720
+lipid droplets, how many lipid droplets are in the cell?
+
+114
+00:08:59,720 --> 00:09:02,680
+I don't know, it could be one, but it might not be.
+
+115
+00:09:02,680 --> 00:09:07,360
+And so I can't probably do a good job of identifying cells by starting with a lipid
+
+116
+00:09:07,360 --> 00:09:10,520
+droplet and then building a cell around that lipid droplet.
+
+117
+00:09:10,520 --> 00:09:15,300
+Those things are probably not in a one to one relationship.
+
+118
+00:09:15,300 --> 00:09:20,300
+So there, this whole like identify primary secondary tertiary paradigm isn't going to
+
+119
+00:09:20,300 --> 00:09:21,980
+work.
+
+120
+00:09:21,980 --> 00:09:30,480
+So if I want to make an independent idea of like where an object is, I need actually more
+
+121
+00:09:30,480 --> 00:09:36,140
+copies of identify primary objects because identify primary objects is the primary one
+
+122
+00:09:36,140 --> 00:09:38,660
+you should always use.
+
+123
+00:09:38,660 --> 00:09:42,820
+It's the one that just sort of thinks about an image and nothing else that sort of doesn't
+
+124
+00:09:42,860 --> 00:09:46,060
+necessarily use other relationships.
+
+125
+00:09:46,060 --> 00:09:50,740
+I say not necessarily because there are ways you can sort of trick it into using other
+
+126
+00:09:50,740 --> 00:09:57,500
+relationships, but and I'll show you what I mean by that.
+
+127
+00:09:57,500 --> 00:10:03,260
+Let me pop the contrast on this guy a bit.
+
+128
+00:10:03,260 --> 00:10:11,380
+So here I want to identify a nucleolide inside my nuclei and you can see that inside a nucleus
+
+129
+00:10:11,500 --> 00:10:18,260
+there's some variable number of nucleolide that is not usually one, but might be different
+
+130
+00:10:18,260 --> 00:10:19,660
+sort of object to object.
+
+131
+00:10:19,660 --> 00:10:23,220
+If I want to find these, how do I do that?
+
+132
+00:10:23,220 --> 00:10:29,820
+I'm going to need to do two different independent primary objects steps because I want these
+
+133
+00:10:29,820 --> 00:10:32,140
+to be identified as totally independent things.
+
+134
+00:10:32,140 --> 00:10:39,580
+I don't want them to sort of have any relationship of count between them.
+
+135
+00:10:39,620 --> 00:10:44,220
+I can still bring in the idea that I want these to live inside the nucleus and the
+
+136
+00:10:44,220 --> 00:10:49,580
+way I can do that is so here I've just done a pre-processing step to get rid of most of
+
+137
+00:10:49,580 --> 00:10:56,380
+that like nucleoplasmic haze and just sort of really bring out my R&E signal here.
+
+138
+00:10:56,380 --> 00:11:03,340
+I can take those nuclei that I've already found and I can use them to make a mask so
+
+139
+00:11:03,340 --> 00:11:15,660
+that I can look just inside nuclei but not impose the assumption that the nuclei are
+
+140
+00:11:15,660 --> 00:11:19,860
+in a one-to-one relationship.
+
+141
+00:11:19,860 --> 00:11:25,460
+So here this sort of hazy stuff that's kind of right at the edge of the nucleus that might
+
+142
+00:11:25,460 --> 00:11:34,500
+even actually be cytoplasmic is now cut off and I can do identify primary objects based
+
+143
+00:11:34,500 --> 00:11:37,300
+on that masked image.
+
+144
+00:11:37,300 --> 00:11:43,380
+So I'm preserving object relationships spatially but I don't have to be sort of wedded to them
+
+145
+00:11:43,380 --> 00:11:46,500
+by count.
+
+146
+00:11:46,500 --> 00:11:52,980
+So this looks like maybe it could use a little bit of tuning but in the interest of time,
+
+147
+00:11:53,220 --> 00:11:59,700
+I won't worry about it too much but I can go in and take a look at my
+
+148
+00:12:02,260 --> 00:12:07,300
+nuclei and my nuclei and
+
+149
+00:12:10,900 --> 00:12:16,500
+yeah that looks again these little ones at the edge I'm not totally sure are real but
+
+150
+00:12:17,460 --> 00:12:21,300
+it's definitely the gist of that.
+
+151
+00:12:21,300 --> 00:12:26,020
+And if I do want to then be able to say things like okay but how many
+
+152
+00:12:27,140 --> 00:12:32,980
+nuclei lie per nuclei, I can use CellProfiler's relate objects module
+
+153
+00:12:34,180 --> 00:12:38,100
+which Erin's going to do a deeper dive on in just an episode or two
+
+154
+00:12:39,220 --> 00:12:45,620
+to say more about that by saying CellProfiler has the parent object, the bigger object, which is
+
+155
+00:12:46,260 --> 00:12:52,420
+this nucleus and it's full of some number of smaller child objects which are the nuclei
+
+156
+00:12:53,700 --> 00:12:58,100
+and the display for this makes it sort of really obvious what that means.
+
+157
+00:12:58,740 --> 00:13:05,620
+So if I zoom in over here I have you know what starts with these one two three four five six
+
+158
+00:13:05,620 --> 00:13:15,460
+nuclei but they all get assigned to this parent nucleus and so again I can use relate objects
+
+159
+00:13:15,460 --> 00:13:23,220
+here so I can say for any nucleus what number of children does it have in terms of nuclei
+
+160
+00:13:24,180 --> 00:13:29,380
+and I can see it says that this one has 13 and this one has five and that will all end up in my
+
+161
+00:13:29,380 --> 00:13:35,220
+object spreadsheets and I can say things about objects that are not in a one-to-one relationship
+
+162
+00:13:36,580 --> 00:13:39,700
+by doing two rounds of primary objects followed by relate.
+
+163
+00:13:40,500 --> 00:13:48,020
+Nice. Yeah so the short take home is one-to-one relationship, primary secondary tertiary,
+
+164
+00:13:48,980 --> 00:13:58,020
+not one-to-one relationship, primary primary relate. Love it. I could have been the whole episode.
+
+165
+00:14:01,620 --> 00:14:04,340
+But why use few words when you can use many?
+
+166
+00:14:04,580 --> 00:14:08,580
+Yeah then we wouldn't be hanging out on the podcast as long so.
+
+167
+00:14:09,220 --> 00:14:12,820
+Yeah much less exciting podcast if we're done in a sentence.
+
+168
+00:14:14,980 --> 00:14:20,020
+And hopefully it makes a little bit more it makes a little bit more sense why and when but
+
+169
+00:14:21,300 --> 00:14:28,260
+very often this is for turning nuclei into cells though it can definitely be also for finding
+
+170
+00:14:28,260 --> 00:14:33,460
+taking any centers of things and making it into bigger things around those centers.
+
+171
+00:14:33,460 --> 00:14:36,900
+So often that is nuclei and cells but it totally doesn't have to be.
+
+172
+00:14:37,460 --> 00:14:44,420
+Yeah and I think you just mentioned you know you mentioned as you're talking about ID primary
+
+173
+00:14:44,420 --> 00:14:51,700
+like how many crazy numbers of settings are there. We have another episode that I can drop
+
+174
+00:14:51,700 --> 00:14:56,180
+in show notes that's a great example where we actually show like it gives you so this is all
+
+175
+00:14:56,180 --> 00:15:02,580
+showing up under advanced settings. If you say no it hides a whole bunch of this and makes guesses
+
+176
+00:15:03,220 --> 00:15:11,060
+and that might be enough like that might actually work so don't get intimidated by all of those
+
+177
+00:15:11,060 --> 00:15:19,540
+settings that are there. There's a lot happening under the hood and in part because it's actually
+
+178
+00:15:19,540 --> 00:15:26,180
+a bunch of different modules you know this could all be broken out in different modules of sort of
+
+179
+00:15:26,180 --> 00:15:32,100
+doing pre-processing on an image and doing you know water shedding and then separating objects
+
+180
+00:15:32,100 --> 00:15:39,940
+those all can be broken up in lots of different pieces step by step but the reason that it looks
+
+181
+00:15:39,940 --> 00:15:45,540
+so intimidating here is because we package them like in the right order helping you connect those
+
+182
+00:15:45,540 --> 00:15:52,420
+steps to make it perhaps more intuitive but that's why it looks so big and scary because it's doing
+
+183
+00:15:52,420 --> 00:15:59,860
+a whole lot more than any other single module in all of CellProfiler. Yeah I think I think that's
+
+184
+00:15:59,860 --> 00:16:06,260
+true I think it is probably doing more than anyone and yeah in 3D those aren't sort of put
+
+185
+00:16:06,260 --> 00:16:12,980
+into one big module they're sort of broken into smaller ones and so that's if you if you're familiar
+
+186
+00:16:12,980 --> 00:16:16,420
+with sort of doing all those things one at a time in the specific modules for doing this one at a
+
+187
+00:16:16,420 --> 00:16:24,100
+time it's probably because you work in 3D in CellProfiler. Awesome well thank you so much for
+
+188
+00:16:24,100 --> 00:16:30,180
+letting me give you the primary secondary tertiary tour. Thanks so much for leading us on this tour
+
+189
+00:16:30,180 --> 00:16:37,380
+I think very helpful uh place to to start when thinking about objects in CellProfiler. Yep
+
+190
+00:16:37,380 --> 00:16:52,660
+great to see you. You too hon. Bye!
+

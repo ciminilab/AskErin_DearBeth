@@ -51,25 +51,27 @@ Want to see Erin and Beth explain or demo your (least) favorite image analysis c
 | Episode 38 - [Running a Custom Cellpose Model in CellProfiler](https://youtu.be/Q004hyxCeYE) | | | | [Translocation tutorial](https://tutorials.cellprofiler.org/#translocation), [CellProfiler plugins](https://plugins.cellprofiler.org/overview.html) |
 | Episode 39 - [Working with Collaborators Part 3/3 - Difficult Collaboratorations](https://youtu.be/b974BY9sLUw) | | | | |
 | Episode 40 - [How Sparkly are My Cells? Or How to Quantify Punctate Signal in Cells](https://youtu.be/vf1FOfZbz6c) | [Pipeline and metadata file available here](https://github.com/ciminilab/AskErin_DearBeth/tree/main/files/Ep40) | [BBBC015](https://bbbc.broadinstitute.org/BBBC015) | [CC BY 3.0](http://creativecommons.org/licenses/by/3.0/) | [ilastik website](https://www.ilastik.org/), [Molab Marimo+Pygwalker data exploration notebook](https://molab.marimo.io/notebooks/nb_kRakaH3d7fhVQt6gzxPfCy/app) - if it doesn't work or shows an error, you'll need to hit "Run it now" and log in with a free account |
-| Episode 41 - [Understanding and Using Distance Transforms in CellProfiler](https://youtu.be/cE5QViBVKRY) | [Pipeline and images](https://github.com/ciminilab/AskErin_DearBeth/tree/main/files/Ep41). | DNA image originally from cpg0021-periscope in the [Cell Painting Gallery](https://broadinstitute.github.io/cellpainting-gallery/overview.html). | [CC-0](https://creativecommons.org/public-domain/cc0/) | |
+| Episode 41 - [Understanding and Using Distance Transforms in CellProfiler](https://youtu.be/cE5QViBVKRY) | [Pipeline and images](https://github.com/ciminilab/AskErin_DearBeth/tree/main/files/Ep41) | DNA image originally from cpg0021-periscope in the [Cell Painting Gallery](https://broadinstitute.github.io/cellpainting-gallery/overview.html) | [CC-0](https://creativecommons.org/public-domain/cc0/) | |
 | Episode 42 - [Image corrections - When Do You Need Them?](https://youtu.be/FHXuFIZUvP8) | | | | |
 | Episode 43 - [Live from I2K/BINA 2026: Potpourri of Questions](https://youtu.be/-DnckuJcT0M) | | | | [Images To Knowledge (I2K) conference](https://www.i2kconference.org), [Bioimaging North America (BINA)](https://www.bioimagingnorthamerica.org) |
-| Episode 44 - [Live from I2K/BINA 2026: LLM's, Image Analysis, and Moral Philosophy](https://youtu.be/M3hAPrFmBNs)| | | | [Images To Knowledge (I2K) conference](https://www.i2kconference.org), [Bioimaging North America (BINA)](https://www.bioimagingnorthamerica.org), [The Good Place TV Show](https://en.wikipedia.org/wiki/The_Good_Place), [How to Be Perfect: The Correct Answer to Every Moral Question (2022) - by Michael Schur](https://en.wikipedia.org/wiki/How_to_Be_Perfect) |
+| Episode 44 - [Live from I2K/BINA 2026: LLM's, Image Analysis, and Moral Philosophy](https://youtu.be/M3hAPrFmBNs) | | | | [Images To Knowledge (I2K) conference](https://www.i2kconference.org), [Bioimaging North America (BINA)](https://www.bioimagingnorthamerica.org), [The Good Place TV Show](https://en.wikipedia.org/wiki/The_Good_Place), [How to Be Perfect: The Correct Answer to Every Moral Question (2022) - by Michael Schur](https://en.wikipedia.org/wiki/How_to_Be_Perfect) |
 | Episode 45 - [Finding the Right Starting Point 1/2: What Matters In An Existing Workflow?](https://youtu.be/iw8oZxmhJhk) | | | | |
 | Episode 46 - [So You Want to Be an Image Analyst - Career Advice](https://youtu.be/k5Xt3vPuPp8) | | | | |
-
 
 <p hidden>
 Commented out text not shown on the page- stuff in the arrow brackets with the ! is also a hidden comment
 
-
-
-
-
 | Episode 47 - [Finding the Right Starting Point 2/2: Where to find existing image analysis workflows?](https://youtu.be/96uey_Ffj2E) | | | | [PubMed](https://pubmed.ncbi.nlm.nih.gov), [CellProfiler Tutorials](https://tutorials.cellprofiler.org), [Image.sc Forum](https://forum.image.sc), [Published CellProfiler Pipelines](https://cellprofiler.org/published-pipelines), [Napari Gallery](https://napari.org/stable/gallery.html), [BioImage Archive Galleries](https://beta.bioimagearchive.org/bioimage-archive/galleries), [SSDB Similarity Search](https://ssbd.riken.jp/similarity-search/) |
+| Episode 48 - [Identify Primary, Secondary, and Tertiary Objects Modules in CellProfiler](https://youtu.be/uzGGp5_vhTw) | | | | |
+| Episode 49 - [Ask An Imaging Nerd - Informational Interview with Caroline Miller](https://youtu.be/rwm1iB43sKY) | | | | |
+| Episode 50 - [Parent/Child Relationships in CellProfiler](https://youtu.be/-2NheewH_FA) | [Pipeline](https://github.com/ciminilab/AskErin_DearBeth/tree/main/files/Ep50) | [Images](https://github.com/ciminilab/AskErin_DearBeth/tree/main/files/Ep50), originally from [BBBC013](https://bbbc.broadinstitute.org/BBBC013) | [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/) | |
+| Episode 51 - [Ask An Imaging Nerd - Informational Interview with Michelle Itano](LINK) | | | | |
+| Episode 52 - [Intro to Colocalization Analysis in Bioimaging](https://youtu.be/RG83ftto_Ro) | | | | Pablo Ariel’s "Colocalization analysis workshop" [Videos](https://www.youtube.com/playlist?list=PL_P0beEBCtVLwzO8RzZ19-rD3k8spDxH4) and [Exercises](https://cdr.lib.unc.edu/concern/multimeds/3j333c851), Romain Guiet’s lecture ["A localization tale"](https://zenodo.org/records/10854280) |
+| Episode 53 - [Ask An Imaging Nerd - Informational Interview with Erick Ratamero](LINK) | | | | |
 
 TEMPLATE ROW
-| Episode X - TITLE - Coming Soon! <!-- [TITLE](link) --> | [Pipelines available here](LINK) / Coming soon! | [LINK to host](), [folder here](LINK_TO_OUR_FOLDER) | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) / SOME OTHER LICENSE | [SOME_OTHER_RESOURCE]() |
+| Episode X - [TITLE](LINK) | [Pipelines available here](LINK) | [Images avilable here](LINK) | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) | [SOME_OTHER_RESOURCE](LINK) |
+| Episode X - [Ask An Imaging Nerd - Informational Interview with PERSONS NAME](LINK) | | | | |
 
 </p>
 

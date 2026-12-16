@@ -15,6 +15,7 @@ s/self profile/CellProfiler/g
 s/Self profile/CellProfiler/g
 s/self profiler/CellProfiler/g
 s/Self profiler/CellProfiler/g
+s/Self Profiler/CellProfiler/g
 s/self-profiler/CellProfiler/g
 s/self-profile/CellProfiler/g
 s/saw profiler/CellProfiler/g
@@ -34,6 +35,8 @@ s/image jay/ImageJ/g
 s/brodeinstitute/Broad Institute/g
 s/brode institute/Broad Institute/g
 s/cell painting/Cell Painting/g
+s/self painting/Cell Painting/g
+s/self-painting/Cell Painting/g
 s/cell painting assay/Cell Painting Assay/g
 s/cell painting gallery/Cell Painting Gallery/g
 s/by layers/bilayers/g
